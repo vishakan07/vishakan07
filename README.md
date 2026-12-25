@@ -12,7 +12,7 @@
 
 🎓 Engineering Student | Artificial Intelligence & Data Science
 
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🤖 Interested in Artificial Intelligence.
 - 📊 Exploring Data Science and Data Analytics.
 - 💻 Learning Java, Python and SQL.
 - 🚀 Interested in building real-world AI-powered applications.
